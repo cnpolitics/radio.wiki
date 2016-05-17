@@ -59,3 +59,7 @@
 	- Science & Medicine > **Social Sciences**
 	- Education > Higher Education
 	- News & Politics
+
+* * *
+
+iTunes 播客分类：<https://help.apple.com/itc/podcasts_connect/#/itc9267a2f12>
