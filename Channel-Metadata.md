@@ -1,5 +1,3 @@
-# CNPolitics Radio Metadata
-
 ### 政见电台
 - Name: 政见电台
 - Website: <http://radio.cnpolitics.org>
