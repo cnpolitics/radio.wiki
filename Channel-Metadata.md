@@ -4,8 +4,8 @@
 - Feed: <http://radio.cnpolitics.org/feed.xml>
 - Desc: 这里是政见出品的几档播客节目的合集。我们致力于拆掉知识的高墙，让普通人接触社科学术研究中的新知和思想精华。网站：cnpolitics.org；微信公众号：cnpolitics2011。
 - Category:
-	- Science & Medicine > Social Sciences
-	- Education > **Higher Education**
+	- Science & Medicine > **Social Sciences**
+	- Education > Higher Education
 	- Society & Culture > Philosophy
 
 ### 政见｜讲座 & 访谈
