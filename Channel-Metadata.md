@@ -8,8 +8,8 @@
 	- Education > **Higher Education**
 	- Society & Culture > Philosophy
 
-### 政见｜讲座&访谈
-- Name: 政见｜讲座&访谈
+### 政见｜讲座 & 访谈
+- Name: 政见｜讲座 & 访谈
 - Website: <http://radio.cnpolitics.org/scholar>
 - Feed: <http://radio.cnpolitics.org/scholar/feed.xml>
 - Desc: 政见 CNPolitics 举办的沙龙、讲座、访谈精彩内容，原声呈现，如临现场。
