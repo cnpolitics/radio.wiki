@@ -2,7 +2,7 @@
 - Name: 政见合集
 - Website: <http://radio.cnpolitics.org>
 - Feed: <http://radio.cnpolitics.org/feed.xml>
-- Desc: 这里是政见出品的几档播客节目的合集。我们致力于拆掉知识的高墙，让普通人接触社科学术研究中的新知和思想精华。网站 http://cnpolitics.org ，微信公号ID：cnpolitics2011 。
+- Desc: 这里是政见出品的几档播客节目的合集。我们致力于拆掉知识的高墙，让普通人接触社科学术研究中的新知和思想精华。网站：cnpolitics.org；微信公众号：cnpolitics2011。
 - Category:
 	- Science & Medicine > Social Sciences
 	- Education > **Higher Education**
