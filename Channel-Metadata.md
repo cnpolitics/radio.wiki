@@ -7,7 +7,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 这里是政见出品的几档播客节目的合集。我们致力于拆掉知识的高墙，让普通人接触社科学术研究中的新知和思想精华。网站：cnpolitics.org；微信公众号：cnpolitics2011。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- Science & Medicine > **Social Sciences**
 	- Education > Higher Education
@@ -22,7 +22,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 政见 CNPolitics 举办的沙龙、讲座、访谈精彩内容，原声呈现，如临现场。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- Education > **Higher Education**
 	- Science & Medicine > Social Sciences
@@ -37,7 +37,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 知识就像爱与美食，不可或缺，不能辜负。我们把最新的时事和最有意思的知识结合，为你送上新鲜的干货。政见 CNPolitics 出品。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- **News & Politics**
 	- Science & Medicine > Social Sciences
@@ -52,7 +52,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 政见 CNPolitics 出品的聊天节目。我们正常说话，轻松聊天，把那些不说人话的深奥理论用简单的语言解释给你听。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- **News & Politics**
 	- Science & Medicine > Social Sciences
@@ -67,7 +67,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 政见 CNPolitics 出品的读书节目。在这里，我们将与你分享优秀且优美的社科作品，用声音传递美与智慧。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- Science & Medicine > **Social Sciences**
 	- Education > Higher Education
@@ -82,7 +82,7 @@
 - author: 政见 CNPolitics.org
 - email: webmaster@cnpolitcs.org
 - description: 打开这本声音词典，花几分钟时间，轻松了解新鲜词汇和概念。政见 CNPolitics 出品。
-- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
+- copyright: 政见 CNPolitics.org
 - category:
 	- Science & Medicine > **Social Sciences**
 	- Education > Higher Education
