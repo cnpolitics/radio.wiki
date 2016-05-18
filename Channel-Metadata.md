@@ -44,10 +44,15 @@
 	- Education > Higher Education
 
 ### 政常说话
-- Name: 政见｜政常说话
-- Website: <http://radio.cnpolitics.org/talk>
-- Feed: <http://radio.cnpolitics.org/talk/feed.xml>
-- Desc: 政见 CNPolitics 出品的聊天节目。我们正常说话，轻松聊天，把那些不说人话的深奥理论用简单的语言解释给你听。
+- title: 政见｜政常说话
+- subtitle: The Talk | CNPolitcs Radio
+- url: http://radio.cnpolitics.org/talk
+- feed: http://radio.cnpolitics.org/talk/feed.xml
+- cover: http://radio.cnpolitics.org/assets/cover/talk-cover1400-v1.0.jpg
+- author: 政见 CNPolitics.org
+- email: webmaster@cnpolitcs.org
+- description: 政见 CNPolitics 出品的聊天节目。我们正常说话，轻松聊天，把那些不说人话的深奥理论用简单的语言解释给你听。
+- copyright: 政见 CNPolitics.org 版权所有。CNPolitics.org, All Rights Reserverd.
 - category:
 	- **News & Politics**
 	- Science & Medicine > Social Sciences
