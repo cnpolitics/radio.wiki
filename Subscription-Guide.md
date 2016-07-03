@@ -25,3 +25,8 @@ Apple 出品的 [Podcasts][podcasts]（播客），以及 [Castro][castro]、[Ov
 [overcast]: https://overcast.fm/
 [antennapod]: http://antennapod.org/
 [pocketcasts]: http://www.shiftyjelly.com/pocketcasts
+
+* * *
+
+##### 相关内容
+- [网址迁移](https://github.com/cnpolitics/radio/wiki/URL-Moving)
