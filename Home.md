@@ -16,5 +16,5 @@
 * * *
 
 ##### 相关内容
-- [订阅方法](https://github.com/cnpolitics/radio/wiki/Subscription-Guide)
-- [网址迁移](https://github.com/cnpolitics/radio/wiki/URL-Moving)
+- [订阅方法](https://github.com/cnpolitics/radio/wiki/subscription-guide)
+- [网址迁移](https://github.com/cnpolitics/radio/wiki/url-moving)
