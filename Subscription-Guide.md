@@ -2,7 +2,7 @@
 
 在通用播客客户端内添加对应频道的订阅地址（例如 `http://cnpolitics.github.io/radio/feed.xml`）或搜索播客名称，即可订阅。另有以下快捷通道，可供便利之用：
 
-- 政见合集：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-he-ji/id1115782230?mt=2) / [Overcast](https://overcast.fm/itunes1115782230) / [Pocket Casts](http://pca.st/n1AY)
+- 合集：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-he-ji/id1115782230?mt=2) / [Overcast](https://overcast.fm/itunes1115782230) / [Pocket Casts](http://pca.st/n1AY)
 - 政正有词：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-zheng-zheng-you-ci/id1115783828?mt=2) / [Overcast](https://overcast.fm/itunes1115783828) / [Pocket Casts](http://pca.st/xtHc)
 - 政好读书：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-zheng-hao-du-shu/id1115780911?mt=2) / [Overcast](https://overcast.fm/itunes1115780911) / [Pocket Casts](http://pca.st/R26w)
 - 政常说话：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-zheng-chang-shuo/id1115783826?mt=2) / [Overcast](https://overcast.fm/itunes1115783826) / [Pocket Casts](http://pca.st/LLJJ)
