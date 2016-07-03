@@ -4,7 +4,7 @@
 
 使用通用播客客户端的听众，建议重新订阅各频道，以便及时收到后续推送。如有疑难，欢迎致信 <webmaster@cnpolitics.org> 或关注微信公众号 [cnpolitics2011][wechat-qrcode] 进行交流。
 
-#### 各频道订阅地址
+#### 订阅地址
 - 合集：<http://cnpolitics.github.io/radio/feed.xml>
 - 政正有词：<http://cnpolitics.github.io/radio/meme/feed.xml>
 - 政好读书：<http://cnpolitics.github.io/radio/read/feed.xml>
