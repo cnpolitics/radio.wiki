@@ -10,7 +10,7 @@
 - 讲座 & 访谈：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-jiang-zuo-fang-tan/id1115782232?mt=2) / [Overcast](https://overcast.fm/itunes1115782232) / [Pocket Casts](http://pca.st/9kBY)
 
 #### 订阅地址
-- 政见合集：<http://cnpolitics.github.io/radio/feed.xml>
+- 合集：<http://cnpolitics.github.io/radio/feed.xml>
 - 政正有词：<http://cnpolitics.github.io/radio/meme/feed.xml>
 - 政好读书：<http://cnpolitics.github.io/radio/read/feed.xml>
 - 政常说话：<http://cnpolitics.github.io/radio/talk/feed.xml>
