@@ -1,2 +1,3 @@
 - [关于政见播客](https://github.com/cnpolitics/radio/wiki)
+- [订阅方法](https://github.com/cnpolitics/radio/wiki/Subscription-Guide)
 - [网址迁移](https://github.com/cnpolitics/radio/wiki/URL-Moving)
