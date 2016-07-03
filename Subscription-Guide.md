@@ -29,4 +29,4 @@ Apple 出品的 [Podcasts][podcasts]（播客），以及 [Castro][castro]、[Ov
 * * *
 
 ##### 相关内容
-- [网址迁移](https://github.com/cnpolitics/radio/wiki/URL-Moving)
+- [网址迁移](https://github.com/cnpolitics/radio/wiki/url-moving)
