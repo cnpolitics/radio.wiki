@@ -2,7 +2,7 @@
 
 为减少访问障碍，政见各播客将更换域名。网站新地址为 [http://cnpolitics.github.io/radio][new-url]。
 
-以通用播客客户端订阅的听众，建议重新订阅各频道，以便及时收到后续节目的推送。如有疑难，欢迎致信 <webmaster@cnpolitics.org> 或关注微信公众号 [cnpolitics2011][wechat-qrcode] 进行交流。
+使用通用播客客户端的听众，建议重新订阅各频道，以便及时收到后续推送。如有疑难，欢迎致信 <webmaster@cnpolitics.org> 或关注微信公众号 [cnpolitics2011][wechat-qrcode] 进行交流。
 
 #### 各频道订阅地址
 - 政见合集：<http://cnpolitics.github.io/radio/feed.xml>
