@@ -1,3 +1,5 @@
+# 网址迁移通知
+
 为减少访问障碍，政见 CNPolitics 各播客将暂停原域名，改用 GitHub Pages 提供的网址。网站地址现为 [http://cnpolitics.github.io/radio][new-url]。
 
 以通用播客客户端订阅的听众，建议重新订阅各频道，以便及时收到后续节目的推送。如有疑难，欢迎致信 <webmaster@cnpolitics.org> 或关注微信公众号 [cnpolitics2011][wechat-qrcode] 进行交流。
