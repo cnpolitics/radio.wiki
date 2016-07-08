@@ -1,6 +1,6 @@
 ## 政见播客网址迁移
 
-为减少访问障碍，政见各播客将更换域名。播客网站新地址为 [http://cnpolitics.github.io/radio][new-url]。
+为减少访问障碍，政见各播客在 2016 年 7 月上旬更换域名。播客网站新地址为 [http://cnpolitics.github.io/radio][new-url]。
 
 使用通用播客客户端的听众，建议重新订阅各频道，以便及时收到后续推送。如有疑难，欢迎致信 <webmaster@cnpolitics.org> 或关注微信公众号 [cnpolitics2011][wechat-qrcode] 进行交流。
 
