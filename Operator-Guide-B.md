@@ -24,3 +24,9 @@
 
 4. 完成后将出现提示信息 `Hexo is running at http://localhost:4000/`，在浏览器中打开 <http://localhost:4000> 即可预览由本地服务器虚拟的网站
 5. 在终端中按 Control+C (Mac) 或 Ctrl+C (Win) 可关闭本地服务器，进行后续操作
+
+* * *
+
+#### 相关指南
+- [播客管理员操作指南（一）：环境搭建](https://github.com/cnpolitics/radio/wiki/Operator-Guide-A)
+- [播客管理员操作指南（三）：节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
