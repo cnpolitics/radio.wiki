@@ -19,7 +19,7 @@
 6. 手动升级黄色包至最新版（设包名为 `<package-name>`，latest 版本为 `<x.y.z>`）：
 
     ```shell
-    npm <package-name>@<x.y.z> --save
+    npm install <package-name>@<x.y.z> --save
     ```
 
 #### 注意事项
