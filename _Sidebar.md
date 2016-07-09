@@ -1,3 +1,7 @@
 - [关于政见播客](https://github.com/cnpolitics/radio/wiki/home)
 - [订阅方法](https://github.com/cnpolitics/radio/wiki/subscription-guide)
 - [网址迁移](https://github.com/cnpolitics/radio/wiki/url-moving)
+- 管理员指南
+  1. [环境搭建](https://github.com/cnpolitics/radio/wiki/Operator-Guide-A)
+  2. [发布工具](https://github.com/cnpolitics/radio/wiki/Operator-Guide-B)
+  3. [节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
