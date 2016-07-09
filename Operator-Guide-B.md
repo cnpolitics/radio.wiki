@@ -8,7 +8,7 @@
 	- 点击主界面右上角齿轮图标
 	- 点击 Setting… > Add Account…
 	- 依提示添加 GitHub 帐户
-4. 点选「Remote」面板，在「GitHub」分组下找到 `realfish/cnp-radio` 并「Clone」到本地，生成一个新的文件夹
+4. 点选「Remote」面板，在「GitHub」分组下找到 `cnpolitics/radio` 并「Clone」到本地，生成一个新的文件夹
 
 #### 第 5 步：安装播客发布工具
 1. 在终端中，通过 `cd` 命令进入到第 4 步所生成的文件夹
