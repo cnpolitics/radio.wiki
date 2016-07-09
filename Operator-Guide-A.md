@@ -48,3 +48,8 @@
 [osx-terminal]: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line
 [win-cmd]: http://windows.microsoft.com/zh-cn/windows-vista/open-a-command-prompt-window
 [hexo-doc]: https://hexo.io/docs/index.html
+
+* * *
+
+- [播客管理员操作指南（二）：安装发布工具](https://github.com/cnpolitics/radio/wiki/Operator-Guide-B)
+- [播客管理员操作指南（三）：节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
