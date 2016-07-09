@@ -54,3 +54,4 @@
 #### 相关指南
 - [播客管理员操作指南（二）：发布工具](https://github.com/cnpolitics/radio/wiki/Operator-Guide-B)
 - [播客管理员操作指南（三）：节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
+- [播客管理员操作指南（四）：工具升级](https://github.com/cnpolitics/radio/wiki/Operator-Guide-D)
