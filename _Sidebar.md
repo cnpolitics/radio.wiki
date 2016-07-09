@@ -8,3 +8,4 @@
   - [环境搭建](https://github.com/cnpolitics/radio/wiki/Operator-Guide-A)
   - [发布工具](https://github.com/cnpolitics/radio/wiki/Operator-Guide-B)
   - [节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
+  - [工具升级](https://github.com/cnpolitics/radio/wiki/Operator-Guide-D)
