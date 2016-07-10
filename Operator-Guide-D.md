@@ -22,6 +22,12 @@
     npm install <package-name>@<x.y.z> --save
     ```
 
+7. 清理旧版工具生成的网站数据及缓存，减少故障：
+
+    ```shell
+    hexo clean
+    ```
+
 #### 注意事项
 - 留心 `npm` 命令尾部的 `--save`
 - 真实的包名 `<package-name>` 或版本号 `<x.y.z>` 不含尖括号
