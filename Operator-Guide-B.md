@@ -3,7 +3,7 @@
 
 #### 第 4 步：用 SourceTree 下载播客发布工具
 1. [下载并安装 SourceTree](https://www.sourcetreeapp.com)
-2. 按软件使用引导注册 Atlassian 帐户并登录
+2. 按软件使用引导注册 Atlassian 帐户并登录，建议在「偏好设置」中将语言设为「English」
 3. 添加自己的 GitHub 帐户
 	- 点击主界面右上角齿轮图标
 	- 点击 Setting… > Add Account…
