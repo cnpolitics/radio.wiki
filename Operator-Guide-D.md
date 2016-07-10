@@ -8,43 +8,38 @@
     npm outdated -g
     ```
 
-2. 上述命令将可供升级的软件包打印为表格，第一列为包名（package name）；可能有红、黄两色标记
-3. 升级全局软件包：
+2. 上述命令将可供升级的软件包打印为表格，第一列为包名（package name），可能有红、黄两色标记；执行以下命令升级全局软件包：
 
     ```shell
     npm update -g
     ```
 
-4. 完成后再次执行 `npm outdated -g` 检查全局版本情况，黄色软件包仍会被列出
-5. 手动升级黄色包至最新版（设包名为 `<package-name>`，latest 版本为 `<x.y.z>`）：
+3. 完成后再次执行 `npm outdated -g` 检查全局版本情况，黄色软件包仍会被列出；手动升级黄色包至最新版（设包名为 `<package-name>`，latest 版本为 `<x.y.z>`）：
 
     ```shell
     npm install <package-name>@<x.y.z> -g
     ```
 
 #### 升级发布工具
-1. 在终端中，通过 `cd` 命令进入到[第 4 步][opguide-step4]所生成的文件夹
-2. 检查软件包的版本情况：
+1. 在终端中，通过 `cd` 命令进入到[第 4 步][opguide-step4]所生成的文件夹；检查软件包的版本情况：
 
     ```shell
     npm outdated
     ```
 
-3. 上述命令将可供升级的软件包打印为表格，第一列为包名（package name）；有红、黄两色标记；部分「latest」版本号以 `git` 标记，后文另行说明
-4. 升级所有软件包：
+2. 上述命令将可供升级的软件包打印为表格，第一列为包名（package name），有红、黄两色标记（部分「latest」版本号以 `git` 标记，后文另行说明）；执行以下命令升级软件包：
 
     ```shell
     npm update --save
     ```
 
-5. 完成后再次执行 `npm outdated` 命令检查版本情况，黄色或含 `git` 标记的软件包仍会被列出；`git` 标记者可忽略
-6. 手动升级黄色包至最新版（设包名为 `<package-name>`，latest 版本为 `<x.y.z>`）：
+3. 完成后再次执行 `npm outdated` 命令检查版本情况，黄色或含 `git` 标记的软件包仍会被列出（`git` 标记者可忽略）；手动升级黄色包至最新版（设包名为 `<package-name>`，latest 版本为 `<x.y.z>`）：
 
     ```shell
     npm install <package-name>@<x.y.z> --save
     ```
 
-7. 清理旧版工具生成的网站数据及缓存，减少故障：
+4. 清理旧版工具生成的网站数据及缓存，减少故障：
 
     ```shell
     hexo clean
