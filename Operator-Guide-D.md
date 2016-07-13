@@ -58,5 +58,5 @@
 - [播客管理员操作指南（一）：环境搭建](https://github.com/cnpolitics/radio/wiki/Operator-Guide-A)
 - [播客管理员操作指南（二）：发布工具](https://github.com/cnpolitics/radio/wiki/Operator-Guide-B)
 - [播客管理员操作指南（三）：节目发布](https://github.com/cnpolitics/radio/wiki/Operator-Guide-C)
-- 播客管理员操作指南（四）：工具升级
+-  播客管理员操作指南（四）：工具升级
 - [播客管理员操作指南（五）：协同工作](https://github.com/cnpolitics/radio/wiki/Operator-Guide-E)
