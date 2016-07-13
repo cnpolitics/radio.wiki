@@ -8,7 +8,7 @@
 	hexo g
 	```
 
-4. 在终端中启动本地服务器（`hexo server`），打开 <http://localhost:4000> 预览播客网站的更新情况
+4. 在终端中启动本地服务器（`hexo server`），打开 <http://localhost:4000/radio/> 预览播客网站的更新情况
 5. 若在预览中发现节目信息有误，可重复上述 2、3、4 项以修订
 6. 确认无误后在终端内关闭本地服务器（Control+C / Ctrl+C），并输入**布署**命令（deploy）：
 	```shell
