@@ -1,6 +1,6 @@
 ## 播客订阅方法
 
-在通用播客客户端内添加对应频道的订阅地址（例如 `http://cnpolitics.github.io/radio/feed.xml`）或搜索播客名称，即可订阅。另有以下快捷通道，可供便利之用：
+在通用播客客户端内添加对应频道的订阅地址（例如 `https://cnpolitics.github.io/radio/feed.xml`）或搜索播客名称，即可订阅。另有以下快捷通道，可供便利之用：
 
 - 合集：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-he-ji/id1115782230?mt=2) / [Overcast](https://overcast.fm/itunes1115782230) / [Pocket Casts](http://pca.st/n1AY)
 - 政正有词：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-zheng-zheng-you-ci/id1115783828?mt=2) / [Overcast](https://overcast.fm/itunes1115783828) / [Pocket Casts](http://pca.st/xtHc)
