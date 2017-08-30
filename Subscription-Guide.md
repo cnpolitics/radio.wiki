@@ -16,6 +16,7 @@
 - 政常说话：<http://cnpolitics.github.io/radio/talk/feed.xml>
 - 政记干货大排档：<http://cnpolitics.github.io/radio/pub/feed.xml>
 - 讲座 & 访谈：<http://cnpolitics.github.io/radio/scholar/feed.xml>
+- 针尖·多味听觉馆：<http://cnpolitics.github.io/radio/mig/feed.xml>
 
 #### 通用播客客户端
 Apple 出品的 [Podcasts][podcasts]（播客），以及 [Castro][castro]、[Overcast][overcast] 是 iOS 平台常见的播客客户端。Android 用户可在各家应用市场搜索并免费获取 [AntennaPod][antennapod]。[Pocket Casts][pocketcasts] 则广泛地支持了三大移动操作系统。
