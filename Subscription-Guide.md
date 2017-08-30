@@ -10,13 +10,13 @@
 - 讲座 & 访谈：[iTunes](https://geo.itunes.apple.com/cn/podcast/zheng-jian-jiang-zuo-fang-tan/id1115782232?mt=2) / [Overcast](https://overcast.fm/itunes1115782232) / [Pocket Casts](http://pca.st/9kBY)
 
 #### 订阅地址
-- 合集：<http://cnpolitics.github.io/radio/feed.xml>
-- 政正有词：<http://cnpolitics.github.io/radio/meme/feed.xml>
-- 政好读书：<http://cnpolitics.github.io/radio/read/feed.xml>
-- 政常说话：<http://cnpolitics.github.io/radio/talk/feed.xml>
-- 政记干货大排档：<http://cnpolitics.github.io/radio/pub/feed.xml>
-- 讲座 & 访谈：<http://cnpolitics.github.io/radio/scholar/feed.xml>
-- 针尖·多味听觉馆：<http://cnpolitics.github.io/radio/mig/feed.xml>
+- 合集：<https://cnpolitics.github.io/radio/feed.xml>
+- 政正有词：<https://cnpolitics.github.io/radio/meme/feed.xml>
+- 政好读书：<https://cnpolitics.github.io/radio/read/feed.xml>
+- 政常说话：<https://cnpolitics.github.io/radio/talk/feed.xml>
+- 政记干货大排档：<https://cnpolitics.github.io/radio/pub/feed.xml>
+- 讲座 & 访谈：<https://cnpolitics.github.io/radio/scholar/feed.xml>
+- 针尖·多味听觉馆：<https://cnpolitics.github.io/radio/mig/feed.xml>
 
 #### 通用播客客户端
 Apple 出品的 [Podcasts][podcasts]（播客），以及 [Castro][castro]、[Overcast][overcast] 是 iOS 平台常见的播客客户端。Android 用户可在各家应用市场搜索并免费获取 [AntennaPod][antennapod]。[Pocket Casts][pocketcasts] 则广泛地支持了三大移动操作系统。
